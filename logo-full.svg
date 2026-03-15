@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 120" width="420" height="120">
+  <!-- IDR Logo with Text -->
+  <!-- Cube Icon -->
+  <g transform="translate(10, 0)">
+    <!-- Top face -->
+    <polygon points="50,10 90,32 50,54 10,32" fill="#FF6A00" opacity="0.95"/>
+    <!-- Left face -->
+    <polygon points="10,32 50,54 50,98 10,76" fill="#111111" opacity="0.9"/>
+    <!-- Right face -->
+    <polygon points="90,32 50,54 50,98 90,76" fill="#111111" opacity="0.7"/>
+    <!-- Layer lines -->
+    <line x1="30" y1="43" x2="30" y2="65" stroke="#FF6A00" stroke-width="1.5" opacity="0.6"/>
+    <line x1="50" y1="54" x2="50" y2="98" stroke="#FF6A00" stroke-width="1" opacity="0.3"/>
+    <line x1="70" y1="43" x2="70" y2="65" stroke="#FF6A00" stroke-width="1.5" opacity="0.4"/>
+  </g>
+  <!-- Text: Institute of Digital Risk -->
+  <text x="120" y="52" font-family="Inter, Roboto, 'Open Sans', sans-serif" font-size="22" font-weight="700" fill="#111111" letter-spacing="0.5">Institute of</text>
+  <text x="120" y="82" font-family="Inter, Roboto, 'Open Sans', sans-serif" font-size="22" font-weight="700" fill="#111111" letter-spacing="0.5">Digital Risk</text>
+  <!-- Accent bar -->
+  <rect x="120" y="90" width="40" height="3" rx="1.5" fill="#FF6A00"/>
+</svg>

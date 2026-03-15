@@ -1,4 +1,4 @@
-# Assignment 2
+# Assignment 
 
 This is a simple web project containing an HTML, CSS, and JavaScript file.
 
